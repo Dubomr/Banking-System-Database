@@ -4,6 +4,8 @@ A relational database for a retail bank, built on **Microsoft SQL Server**, with
 
 It covers customers, joint accounts, debit and credit cards, loans with installment plans, branches and employees. The business rules live in the database itself (constraints, triggers and stored procedures), so they hold no matter which application writes the data.
 
+**▶ Try it in your browser:** [dubomr.github.io/#banking](https://dubomr.github.io/#banking), a JavaScript re-creation with the same tables, rules, triggers and 45 checks on a smaller data set. Nothing to install.
+
 ![Transfer between two accounts in the interface](docs/images/interface_transaction.png)
 
 ## Highlights
